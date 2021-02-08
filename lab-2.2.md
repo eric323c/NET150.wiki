@@ -1,0 +1,1 @@
+In this lab we discovered Mac address and learned how to use Wireshark and traffic analyze. When opening wireshark, I saw the Wifi interface immediately and double clicked it to open it. Later on, I filtered the traffic using "ipcm" to find specific results. Finally, to find the Mac addresses I double clicked on the correct packets and found the addresses in the second textbox.
