@@ -1,0 +1,2 @@
+In this lab, we learned how to use packet tracer and we set up several devices and pinged them to see the results.
+In order to deploy workstations, you go to the toolbar at the bottom left and click on end devices, then choose which one. Switches are in the same toolbar under the name switches. Find connections on the same toolbar and decide which cable to connect said devices with. Then, click on a pc and click desktop, then choose the command prompt to access the terminal.
