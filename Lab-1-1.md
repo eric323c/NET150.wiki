@@ -1,0 +1,2 @@
+In this lab we got in depth on ping, tracert, and nslookup. These will all be useful for future reference.
+Ping helps measures the time it takes to reach the designated computer, while tracert is used to track the pathway a packet takes to reach a destination and nslookup, also known as name server lookup, obtains the DNS records for ip mapping and obtaining the domain name. They all are used by typing them into the command prompt with the designated IP address. To open a command prompt, simply press the windows button and type in cmd.
